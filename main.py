@@ -1,4 +1,4 @@
-"""Grandma's Funniest One-Liner entry for make.fun: writes entry.txt."""
+"""Grandma's Funniest One-Liner entry for make.fun: writes entry.txt (117 chars, under the 120 cap)."""
 
 import os
 
